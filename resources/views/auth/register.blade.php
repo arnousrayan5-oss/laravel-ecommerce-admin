@@ -1,4 +1,4 @@
-<x-Layout>
+<x-layout>
 
     <main
       class="d-flex w-100 align-items-center justify-content-center"
